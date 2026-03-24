@@ -1,0 +1,2 @@
+# LuminaIA
+Lumina por Codex
